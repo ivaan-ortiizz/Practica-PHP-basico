@@ -1,0 +1,3 @@
+Contacto: Pedro | Trabajo: Base de Datos | Teléfono: 918989899 | Dirección: C/Mayor 56 | Otras: Vive cerca
+Contacto: Juan | Trabajo: Sistemas | Teléfono: 65989898 | Dirección: C/Luego 99 | Otras: Te veo
+

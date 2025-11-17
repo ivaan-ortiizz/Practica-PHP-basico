@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Datos del alumno</title>
+</head>
+<body>
+  <h1>DATOS DEL ALUMNO</h1>
+
+  <form action="Alumno-P3.php" method="post">
+    <label for="nombre">Introduzca su nombre:</label>
+    <input type="text" id="nombre" name="nombre"><br><br>
+
+    <label for="telefono">Introduzca su telefono:</label>
+    <input type="text" id="telefono" name="telefono"><br><br>
+
+    <input type="checkbox" id="matriculado" name="matriculado">
+    <label for="matriculado">Matriculado</label><br><br>
+
+    <p>Enseñanza:</p>
+        <input type="radio" id="secundaria" name="grado" value="secundaria">
+        <label for="secundaria">Secundaria</label><br>
+        <input type="radio" id="bachillerato" name="grado" value="bachillerato">
+        <label for="bachillerato">Bachillerato</label><br>
+        <input type="radio" id="ciclo-medio" name="grado" value="ciclo-medio">
+        <label for="ciclo-medio">Ciclo Medio</label><br>
+        <input type="radio" id="ciclo-superior" name="grado" value="ciclo-superior">
+        <label for="ciclo-superior">Ciclo Superior</label><br><br>
+
+    <label for="mostrar">Mostrar datos:</label>
+    <select id="mostrar" name="mostrar">
+      <option value="pantalla" selected>Por Pantalla</option>
+      <option value="archivo">Fichero datos.txt</option>
+    </select><br><br>
+
+    <button type="submit">Enviar datos</button>
+  </form>
+</body>
+</html>
